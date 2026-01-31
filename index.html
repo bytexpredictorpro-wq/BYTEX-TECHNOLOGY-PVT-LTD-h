@@ -1,0 +1,281 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>BYTEX PREDICTOR AVIATOR MAX 2026 – AI TOOL</title>
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<script src="https://cdn.jsdelivr.net/npm/tesseract.js@5/dist/tesseract.min.js"></script>
+
+<style>
+body{
+    margin:0;
+    min-height:100vh;
+    background:linear-gradient(270deg,#050505,#0b0033,#001a33,#050505);
+    background-size:600% 600%;
+    animation:bgMove 15s ease infinite;
+    color:#fff;
+    font-family:Arial,Helvetica,sans-serif;
+    padding:16px;
+}
+@keyframes bgMove{
+    0%{background-position:0% 50%}
+    50%{background-position:100% 50%}
+    100%{background-position:0% 50%}
+}
+
+/* VIDEO */
+.video-wrap{
+    position:relative;
+    padding-bottom:56.25%;
+    height:0;
+    overflow:hidden;
+    border-radius:16px;
+    margin-bottom:16px;
+}
+.video-wrap iframe{
+    position:absolute;
+    top:0;left:0;
+    width:100%;height:100%;
+}
+
+/* TOP TIME */
+.top-time{
+    text-align:center;
+    padding:10px;
+    border-radius:14px;
+    margin-bottom:14px;
+    background:#0f0f0f;
+    font-size:14px;
+    font-weight:bold;
+    position:relative;
+}
+.top-time::before{
+    content:"";
+    position:absolute;
+    inset:-2px;
+    border-radius:16px;
+    background:linear-gradient(270deg,#00eaff,#ffd700,#bb86fc,#00eaff);
+    background-size:400% 400%;
+    animation:borderFlow 5s linear infinite;
+    z-index:-1;
+}
+
+/* LOGO */
+.logo{
+    text-align:center;
+    font-size:26px;
+    font-weight:900;
+    background:linear-gradient(90deg,#00eaff,#ffd700,#bb86fc,#00eaff);
+    background-size:300% 300%;
+    -webkit-background-clip:text;
+    -webkit-text-fill-color:transparent;
+    animation:logoFlow 4s linear infinite;
+}
+@keyframes logoFlow{
+    0%{background-position:0% 50%}
+    50%{background-position:100% 50%}
+    100%{background-position:0% 50%}
+}
+
+/* AI BADGE */
+.ai-badge{
+    display:block;
+    margin:8px auto 14px;
+    padding:6px 14px;
+    border-radius:20px;
+    background:linear-gradient(90deg,#ff004c,#00eaff,#ff004c);
+    background-size:300% 300%;
+    animation:badgeFlow 3s infinite;
+    font-size:13px;
+    font-weight:bold;
+    width:max-content;
+}
+@keyframes badgeFlow{
+    0%{background-position:0% 50%}
+    50%{background-position:100% 50%}
+    100%{background-position:0% 50%}
+}
+
+/* LINKS */
+.links{
+    display:flex;
+    gap:10px;
+    justify-content:center;
+    flex-wrap:wrap;
+    margin:14px 0 22px;
+}
+.link-btn{
+    padding:10px 18px;
+    border-radius:14px;
+    color:#fff;
+    font-weight:bold;
+    text-decoration:none;
+}
+.btn-whatsapp{background:#25D366;}
+.btn-youtube{background:#ff0000;}
+.btn-telegram{background:#229ED9;}
+.btn-bytex{background:#1DB954;}
+
+/* CARDS */
+.card{
+    position:relative;
+    padding:16px;
+    border-radius:18px;
+    background:#0f0f0f;
+    margin-bottom:18px;
+}
+.card::before{
+    content:"";
+    position:absolute;
+    inset:-2px;
+    border-radius:20px;
+    background-size:400% 400%;
+    animation:borderFlow 6s linear infinite;
+    z-index:-1;
+}
+.box1::before{background:linear-gradient(270deg,#00eaff,#00ff99,#00eaff);}
+.box2::before{background:linear-gradient(270deg,#ff00cc,#ff8800,#ff00cc);}
+.final::before{background:linear-gradient(270deg,#ffd700,#ff8800,#ffd700);}
+.note::before{background:linear-gradient(270deg,#ff9a00,#ff006a,#ff9a00);}
+
+/* BUTTON */
+button{
+    width:100%;
+    padding:12px;
+    border:none;
+    border-radius:12px;
+    font-weight:bold;
+    background:linear-gradient(90deg,#00ffc8,#00aaff);
+}
+input{display:none;}
+.result{margin-top:8px;color:#ffd700;font-size:16px;}
+
+/* LIVE */
+.live-badge{
+    position:absolute;
+    top:-10px;
+    right:14px;
+    background:red;
+    padding:4px 10px;
+    border-radius:20px;
+    font-size:12px;
+    animation:blink 1s infinite;
+}
+@keyframes blink{50%{opacity:.3}}
+#countdown{margin-top:6px;font-size:18px;color:#00ffcc;}
+.note li{line-height:1.9;font-size:14px;}
+</style>
+</head>
+
+<body>
+
+<!-- VIDEO -->
+<div class="video-wrap">
+<iframe src="https://player.vimeo.com/video/1160375068?autoplay=1&muted=1&loop=1&title=0&byline=0&portrait=0"
+allow="autoplay; fullscreen"></iframe>
+</div>
+
+<!-- LIVE DATE TIME -->
+<div class="top-time" id="nowTime">📅 Date: --/--/---- | ⏰ Time: --:--:--</div>
+
+<div class="logo">BYTEX PREDICTOR AVIATOR MAX 2026</div>
+<div class="ai-badge">🤖 AI POWERED TOOL</div>
+
+<!-- BUTTONS -->
+<div class="links">
+<a class="link-btn btn-whatsapp" href="https://chat.whatsapp.com/ByduF4Y2aR10aYJZT0x2Yc?mode=gi_t" target="_blank">💬 WhatsApp</a>
+<a class="link-btn btn-youtube" href="https://youtube.com/@bytex_predictor_pro?si=7gfHyxhHpuoJTaZX" target="_blank">▶️ YouTube</a>
+<a class="link-btn btn-telegram" href="https://t.me/SQL_PREDICTOR_HACK" target="_blank">✈️ Telegram</a>
+<a class="link-btn btn-bytex" href="https://naween54321.github.io/SRI_LANKA_BYTEX_SIGNAL_PREDICTOR_2025/" target="_blank">🌐 BYTEX</a>
+</div>
+
+<div class="card box1">
+<h3>BOX 01 – 7 ODD</h3>
+<button onclick="f1.click()">Open Gallery</button>
+<input id="f1" type="file" accept="image/*" onchange="scan(this,1)">
+<div class="result" id="t1">TIME 1: --:--:--</div>
+</div>
+
+<div class="card box2">
+<h3>BOX 02 – 7 ODD</h3>
+<button onclick="f2.click()">Open Gallery</button>
+<input id="f2" type="file" accept="image/*" onchange="scan(this,2)">
+<div class="result" id="t2">TIME 2: --:--:--</div>
+</div>
+
+<div class="card final" id="liveBox">
+<div class="live-badge">● LIVE</div>
+<h3>10 ODD NEXT ROUND TIME</h3>
+<div class="result" id="final">--:--:-- / --:--:--</div>
+<div class="result" id="countdown">⏰ --:--</div>
+</div>
+
+<!-- IMPORTANT POINTS -->
+<div class="card note">
+<h3>📌 වැදගත් කරුණු</h3>
+<ul>
+<li>මෙය AI Assist Tool එකක් පමණි – hack එකක් නොවේ.</li>
+<li>7+ ODD screenshots දෙකක් අනිවාර්යයි.</li>
+<li>TIME පැහැදිලිව පෙනෙන screenshots භාවිතා කරන්න.</li>
+<li>MAIN TIME = Countdown + alert.</li>
+<li>BACKUP TIME = +1 minute safety window.</li>
+<li>Countdown device time මත පදනම් වේ.</li>
+<li>Decision making සහ money management userගේ වගකීමයි.</li>
+</ul>
+</div>
+
+<script>
+function updateNow(){
+let d=new Date();
+nowTime.innerText="📅 Date: "+
+String(d.getDate()).padStart(2,'0')+"/"+
+String(d.getMonth()+1).padStart(2,'0')+"/"+
+d.getFullYear()+" | ⏰ Time: "+
+String(d.getHours()).padStart(2,'0')+":"+
+String(d.getMinutes()).padStart(2,'0')+":"+
+String(d.getSeconds()).padStart(2,'0');
+}
+setInterval(updateNow,1000);updateNow();
+
+let time1=null,time2=null,countdownTimer=null;
+function scan(input,box){
+if(!input.files[0])return;
+Tesseract.recognize(input.files[0],'eng').then(({data:{text}})=>{
+let m=text.match(/(\d{2}):(\d{2}):(\d{2})/);
+if(!m)return alert("TIME detect failed");
+let sec=(+m[1])*3600+(+m[2])*60+(+m[3]);
+if(box===1){time1=sec;t1.innerText="TIME 1: "+m[0];}
+else{time2=sec;t2.innerText="TIME 2: "+m[0];}
+calculate();
+});
+}
+function calculate(){
+if(time1!==null&&time2!==null){
+let diff=time2-time1;
+let first=time2+diff+60;
+let second=first+60;
+final.innerText=format(first)+" / "+format(second);
+startCountdown(first);
+liveBox.scrollIntoView({behavior:"smooth"});
+}
+}
+function startCountdown(t){
+clearInterval(countdownTimer);
+countdownTimer=setInterval(()=>{
+let n=new Date();
+let now=n.getHours()*3600+n.getMinutes()*60+n.getSeconds();
+let r=t-now;
+if(r<=0){clearInterval(countdownTimer);countdown.innerText="⏰ TIME REACHED";return;}
+countdown.innerText="⏰ "+String(Math.floor(r/60)).padStart(2,'0')+":"+
+String(r%60).padStart(2,'0');
+},1000);
+}
+function format(sec){
+return String(Math.floor(sec/3600)).padStart(2,'0')+":"+
+String(Math.floor(sec%3600/60)).padStart(2,'0')+":"+
+String(sec%60).padStart(2,'0');
+}
+</script>
+
+</body>
+</html>
